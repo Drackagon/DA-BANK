@@ -154,8 +154,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_m7m4b"]
-radius = 16.0
-height = 50.0
+radius = 18.0
+height = 52.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=377428219]
 script = ExtResource("1_0mydc")
@@ -168,5 +168,5 @@ animation = &"Idle"
 autoplay = "Idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=736215192]
-position = Vector2(-4, 1)
+position = Vector2(-3, 0)
 shape = SubResource("CapsuleShape2D_m7m4b")

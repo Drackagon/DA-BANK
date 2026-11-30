@@ -7,6 +7,9 @@ public partial class players: CharacterBody2D
     public const float Speed = 300.0f;
     public const float Deadzone = 0.2f;
 
+    public int balance = 0;
+    public bool pay = false;
+    
     [Export]
     public int DeviceId { get; set; } = 0;
 
@@ -16,6 +19,13 @@ public partial class players: CharacterBody2D
     {
         GD.Print(DeviceId);
         _animatedSprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
+        if (pay == true)
+        {
+            GD.Print("Pay = True");
+            balance += 1;
+            GD.Print(balance);
+            
+        }
     }
 
     public override void _PhysicsProcess(double delta)

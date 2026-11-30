@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Payroll_tscn="*uid://hml50ys1tjso"
+GameManager="*uid://cuvmhuc8xoof5"
 
 [display]
 

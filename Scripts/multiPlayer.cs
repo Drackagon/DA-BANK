@@ -3,23 +3,23 @@ using System;
 
 public partial class multiPlayer : Button
 {
-    // Called when the node enters the scene tree for the first time.
-    public override void _Ready()
-    {
-        Text = "Multi-Player";
-        Pressed += ButtonPressed;
-        GrabFocus();
-        
-    }
+	// Called when the node enters the scene tree for the first time.
+	public override void _Ready()
+	{
+		Text = "Multi-Player";
+		Pressed += ButtonPressed;
+		GrabFocus();
+		
+	}
 
-    // Called every frame. 'delta' is the elapsed time since the previous frame.
-    public override void _Process(double delta)
-    {
-    }
-    
-    private void ButtonPressed()
-    {
-        GD.Print("Button pressed: " + Text);
-        GetTree().ChangeSceneToFile("res://Scenes/map.tscn");
-    }
+	// Called every frame. 'delta' is the elapsed time since the previous frame.
+	public override void _Process(double delta)
+	{
+	}
+	
+	private void ButtonPressed()
+	{
+		GD.Print("Button pressed: " + Text);
+		GetTree().ChangeSceneToFile("res://Scenes/4_player_split_screen.tscn");
+	}
 }

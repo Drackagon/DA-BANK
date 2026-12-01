@@ -202,3 +202,8 @@ shape = SubResource("RectangleShape2D_3wyh8")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=361845237]
 zoom = Vector2(1.5, 1.5)
+
+[node name="Timer" type="Timer" parent="." unique_id=1610594678]
+wait_time = 5.0
+
+[connection signal="timeout" from="Timer" to="." method="payTick"]

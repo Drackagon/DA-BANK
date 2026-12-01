@@ -2,10 +2,10 @@ using Godot;
 using System;
 using DABank.Scripts;
 
-public partial class gameManager : Node
+public partial class GameManager : Node
 {
 	[Export]
-	public players _players;
+	public players Players;
 	
 	public override void _Ready()
 	{

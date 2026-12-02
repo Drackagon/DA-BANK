@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="2_3gyt7"]
 [ext_resource type="PackedScene" uid="uid://dbsly8gmeuwq0" path="res://Scenes/map.tscn" id="2_v3pac"]
 [ext_resource type="PackedScene" uid="uid://bddtakrvwks4o" path="res://Scenes/Player_2.tscn" id="3_v3pac"]
-[ext_resource type="PackedScene" uid="uid://coxe2yxmasp8a" path="res://Scenes/Player_3.tscn" id="4_belge"]
+[ext_resource type="PackedScene" uid="uid://bqremqf04bosd" path="res://Scenes/Player_3.tscn" id="4_belge"]
 [ext_resource type="PackedScene" uid="uid://dondvddv0uflc" path="res://Scenes/Player_4.tscn" id="5_jvn4u"]
 
 [node name="4_player_SplitScreen" type="Control" unique_id=1461967619]
@@ -71,6 +71,11 @@ remote_path = NodePath("../../../../../SubViewportContainer4/SubViewport4/Camera
 [node name="Camera2D" type="Camera2D" parent="GridContainer/SubViewportContainer/SubViewport1" unique_id=350792292]
 position = Vector2(169, 132)
 
+[node name="Control" type="Control" parent="GridContainer/SubViewportContainer" unique_id=1502042547]
+layout_mode = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="GridContainer/SubViewportContainer/Control" unique_id=699790475]
+
 [node name="SubViewportContainer2" type="SubViewportContainer" parent="GridContainer" unique_id=931954757]
 custom_minimum_size = Vector2(576, 324)
 layout_mode = 2
@@ -85,6 +90,9 @@ render_target_update_mode = 4
 
 [node name="Camera2D2" type="Camera2D" parent="GridContainer/SubViewportContainer2/SubViewport2" unique_id=2021006341]
 position = Vector2(946.4418, 104.04019)
+
+[node name="Control" type="Control" parent="GridContainer/SubViewportContainer2" unique_id=800600535]
+layout_mode = 2
 
 [node name="SubViewportContainer3" type="SubViewportContainer" parent="GridContainer" unique_id=1820617663]
 custom_minimum_size = Vector2(576, 324)
@@ -101,6 +109,9 @@ render_target_update_mode = 4
 [node name="Camera2D3" type="Camera2D" parent="GridContainer/SubViewportContainer3/SubViewport3" unique_id=1986130002]
 position = Vector2(811, 154)
 
+[node name="Control" type="Control" parent="GridContainer/SubViewportContainer3" unique_id=37197413]
+layout_mode = 2
+
 [node name="SubViewportContainer4" type="SubViewportContainer" parent="GridContainer" unique_id=96288008]
 custom_minimum_size = Vector2(576, 324)
 layout_mode = 2
@@ -115,3 +126,8 @@ render_target_update_mode = 4
 
 [node name="Camera2D4" type="Camera2D" parent="GridContainer/SubViewportContainer4/SubViewport4" unique_id=975494420]
 position = Vector2(56, 136)
+
+[node name="Control" type="Control" parent="GridContainer/SubViewportContainer4" unique_id=174033612]
+layout_mode = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="GridContainer" unique_id=339537081]

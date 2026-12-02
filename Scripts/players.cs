@@ -7,6 +7,9 @@ public partial class players: CharacterBody2D
     public const float Speed = 300.0f;
     public const float Deadzone = 0.2f;
 
+    public int balance = 0;
+    public int pay = 0;
+    
     [Export]
     public int DeviceId { get; set; } = 0;
 
@@ -18,8 +21,17 @@ public partial class players: CharacterBody2D
         _animatedSprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
     }
 
+    public Timer PayTime()
+    {
+        var payTimer = new Timer();
+        AddChild(payTimer);
+        payTimer.WaitTime = 5.0f;
+        return payTimer;
+    }
+
     public override void _PhysicsProcess(double delta)
     {
+        
         Vector2 velocity = Velocity;
 
         Vector2 direction = new Vector2(
@@ -81,5 +93,17 @@ public partial class players: CharacterBody2D
 
         Velocity = velocity;
         MoveAndSlide();
+    }
+
+    public void payTick()
+    {
+        if (pay >= 1)
+        {
+            GD.Print("Pay = True");
+            balance += 25;
+            GD.Print(balance);
+        }
+
+            
     }
 }

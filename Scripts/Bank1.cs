@@ -15,7 +15,9 @@ public partial class Bank1 : TileMapLayer
 		{
 			GD.Print("Player 1 entered");
 			body.Position = new Vector2(3000.0f, 75.0f);
-
+			players players = (players)body;
+			players.GetChild<Timer>(-1).Start();
+			players.pay += 1;
 		}
 	}
 

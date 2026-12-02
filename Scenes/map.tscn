@@ -6058,7 +6058,7 @@ sources/2 = SubResource("TileSetAtlasSource_olcgw")
 [node name="Map" type="Node2D" unique_id=729446096]
 
 [node name="CharacterBody2D2" parent="." unique_id=444781210 instance=ExtResource("3_p3ir5")]
-position = Vector2(500, 263)
+position = Vector2(1210, 302)
 
 [node name="Bank" type="TileMapLayer" parent="." unique_id=1307975681]
 z_index = 1

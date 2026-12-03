@@ -4,9 +4,12 @@ using DABank.Scripts;
 
 public partial class Bank1 : TileMapLayer
 {
+	public GameManager _gamemanager;
+	
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
+		_gamemanager = GetNode<GameManager>("/root/GameManager");
 	}
 
 	public void EnterBank(Node2D body)
@@ -17,6 +20,7 @@ public partial class Bank1 : TileMapLayer
 			body.Position = new Vector2(3000.0f, 75.0f);
 			players players = (players)body;
 			players.GetChild<Timer>(-1).Start();
+			players.payCheck = 25;
 			players.pay += 1;
 		}
 	}
@@ -24,5 +28,9 @@ public partial class Bank1 : TileMapLayer
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
+		if (_gamemanager._player.balance >= 1000)
+		{
+			GetTree().ChangeSceneToFile("res://Scenes/map2.tscn");
+		}
 	}
 }

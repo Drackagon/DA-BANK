@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dt6cqyx4l6uqw"
-path="res://.godot/imported/Room_Builder_free_16x16.png-9af0618936cbf5dd18ffe1ace1d9934d.ctex"
+uid="uid://caelby23y73b6"
+path="res://.godot/imported/orange.png-6e0f7d147e3a51b49d1a391c1f45e1b6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Interior/Interiors_free/16x16/Room_Builder_free_16x16.png"
-dest_files=["res://.godot/imported/Room_Builder_free_16x16.png-9af0618936cbf5dd18ffe1ace1d9934d.ctex"]
+source_file="res://Assets/ProgressTextures/orange.png"
+dest_files=["res://.godot/imported/orange.png-6e0f7d147e3a51b49d1a391c1f45e1b6.ctex"]
 
 [params]
 

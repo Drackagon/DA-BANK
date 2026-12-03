@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c37liy4nv1ff2"
-path="res://.godot/imported/Interiors_free_32x32.png-fcd5af2b9d435a47e09e3a9523dd9d18.ctex"
+uid="uid://d38jjcupfgfwf"
+path="res://.godot/imported/basic.png-35c8e0f6172dc173351ae266d4e2abfc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Interior/Interiors_free/32x32/Interiors_free_32x32.png"
-dest_files=["res://.godot/imported/Interiors_free_32x32.png-fcd5af2b9d435a47e09e3a9523dd9d18.ctex"]
+source_file="res://Assets/ProgressTextures/basic.png"
+dest_files=["res://.godot/imported/basic.png-35c8e0f6172dc173351ae266d4e2abfc.ctex"]
 
 [params]
 

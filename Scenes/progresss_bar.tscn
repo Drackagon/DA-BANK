@@ -1,11 +1,12 @@
-[gd_scene format=3 uid="uid://crp35uxxtwulc"]
+[gd_scene format=3 uid="uid://bxyngdx7ondiw"]
 
-[ext_resource type="Texture2D" uid="uid://d38jjcupfgfwf" path="res://Assets/ProgressTextures/basic.png" id="1_ojpck"]
-[ext_resource type="Texture2D" uid="uid://bq0bepxsnn5uv" path="res://Assets/ProgressTextures/green.png" id="2_lf40a"]
+[ext_resource type="Texture2D" path="res://Assets/ProgressTextures/basic.png" id="1_ojpck"]
+[ext_resource type="Texture2D" path="res://Assets/ProgressTextures/green.png" id="2_lf40a"]
 
 [node name="TestProgresss" type="ProgressBar" unique_id=2032108042]
 offset_right = 4.0
 offset_bottom = 27.0
+show_percentage = false
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1650046362]
 layout_mode = 0

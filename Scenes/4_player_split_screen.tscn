@@ -1,11 +1,12 @@
-[gd_scene format=3 uid="uid://5nmbk2d3ptsw"]
+[gd_scene format=3 uid="uid://xnc2fi05v3ch"]
 
-[ext_resource type="Script" uid="uid://bgdrx2l1vvfn1" path="res://Scripts/SplitScreen.cs" id="1_pua0d"]
+[ext_resource type="Script" path="res://Scripts/SplitScreen.cs" id="1_pua0d"]
 [ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="2_3gyt7"]
 [ext_resource type="PackedScene" uid="uid://dbsly8gmeuwq0" path="res://Scenes/map.tscn" id="2_v3pac"]
 [ext_resource type="PackedScene" uid="uid://bddtakrvwks4o" path="res://Scenes/Player_2.tscn" id="3_v3pac"]
-[ext_resource type="PackedScene" uid="uid://bqremqf04bosd" path="res://Scenes/Player_3.tscn" id="4_belge"]
+[ext_resource type="PackedScene" uid="uid://coxe2yxmasp8a" path="res://Scenes/Player_3.tscn" id="4_belge"]
 [ext_resource type="PackedScene" uid="uid://dondvddv0uflc" path="res://Scenes/Player_4.tscn" id="5_jvn4u"]
+[ext_resource type="PackedScene" uid="uid://bxyngdx7ondiw" path="res://Scenes/progresss_bar.tscn" id="7_v3pac"]
 
 [node name="4_player_SplitScreen" type="Control" unique_id=1461967619]
 layout_mode = 3
@@ -131,3 +132,10 @@ position = Vector2(56, 136)
 layout_mode = 2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="GridContainer" unique_id=339537081]
+
+[node name="TestProgresss" parent="." unique_id=2032108042 instance=ExtResource("7_v3pac")]
+layout_mode = 0
+offset_left = 469.0
+offset_top = 508.0
+offset_right = 473.0
+offset_bottom = 535.0

@@ -20,6 +20,6 @@ public partial class multiPlayer : Button
 	private void ButtonPressed()
 	{
 		GD.Print("Button pressed: " + Text);
-		GetTree().ChangeSceneToFile("res://Scenes/4_player_split_screen.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/map.tscn");
 	}
 }

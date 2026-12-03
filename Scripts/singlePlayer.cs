@@ -20,6 +20,6 @@ public partial class singlePlayer : Button
 	private void ButtonPressed()
 	{
 		GD.Print("Button pressed: " + Text); 
-		GetTree().ChangeSceneToFile("res://Scenes/split_screen.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/map.tscn");
 	}
 }

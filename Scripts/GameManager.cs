@@ -5,7 +5,7 @@ using DABank.Scripts;
 public partial class GameManager : Node
 {
 	[Export]
-	public players Players;
+	public players _player;
 	
 	public override void _Ready()
 	{

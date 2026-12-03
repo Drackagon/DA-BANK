@@ -52,7 +52,7 @@ offset_bottom = 291.0
 focus_neighbor_bottom = NodePath("../multiPlayer")
 mouse_default_cursor_shape = 2
 theme_override_styles/focus = SubResource("StyleBoxFlat_1ehe0")
-text = "Single-Player"
+text = "2-Player"
 script = ExtResource("1_28flt")
 metadata/_edit_use_anchors_ = true
 
@@ -66,5 +66,5 @@ offset_bottom = 353.0
 focus_neighbor_top = NodePath("../singlePlayer")
 mouse_default_cursor_shape = 2
 theme_override_styles/focus = SubResource("StyleBoxFlat_ce3w2")
-text = "Multi-Player"
+text = "4-Player"
 script = ExtResource("2_48xlc")

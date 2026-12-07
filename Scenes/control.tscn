@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bv1kmnxegkdos"]
+
+[ext_resource type="FontFile" uid="uid://0s47eg42qq2y" path="res://Assets/ChangaOne-Regular.ttf" id="1_cgmvo"]
+[ext_resource type="Texture2D" uid="uid://bftvxrcky2uhj" path="res://Assets/Simulator_Essentials_20_Free_Sample/512/currency_gold_coin_stack.png" id="1_sjmnu"]
+
+[node name="Currency" type="Control" unique_id=863704310]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.0840613, 1.1327608)
+
+[node name="Label" type="Label" parent="." unique_id=1910179005]
+layout_mode = 0
+offset_left = 25.000015
+offset_top = -17.0
+offset_right = 66.000015
+offset_bottom = 15.0
+rotation = -0.0005164397
+theme_override_fonts/font = ExtResource("1_cgmvo")
+theme_override_font_sizes/font_size = 23
+text = "0"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1637358639]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.09672073, 0.118995346)
+texture = ExtResource("1_sjmnu")

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bxyngdx7ondiw"]
+
+[ext_resource type="Texture2D" path="res://Assets/ProgressTextures/basic.png" id="1_ojpck"]
+[ext_resource type="Texture2D" path="res://Assets/ProgressTextures/green.png" id="2_lf40a"]
+
+[node name="TestProgresss" type="ProgressBar" unique_id=2032108042]
+offset_right = 4.0
+offset_bottom = 27.0
+show_percentage = false
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1650046362]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 71.0
+offset_right = 57.0
+offset_bottom = 82.0
+scale = Vector2(4, 4)
+texture_under = ExtResource("1_ojpck")
+texture_progress = ExtResource("2_lf40a")

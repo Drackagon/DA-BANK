@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://5nmbk2d3ptsw"]
 
-[ext_resource type="Script" uid="uid://bgdrx2l1vvfn1" path="res://Scripts/SplitScreen.cs" id="1_pua0d"]
+[ext_resource type="Script" uid="uid://vi7qk3tufqwg" path="res://Scenes/SplitScreen4P.cs" id="1_3gyt7"]
 [ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="2_3gyt7"]
 [ext_resource type="PackedScene" uid="uid://dbsly8gmeuwq0" path="res://Scenes/map.tscn" id="2_v3pac"]
 [ext_resource type="PackedScene" uid="uid://bddtakrvwks4o" path="res://Scenes/Player_2.tscn" id="3_v3pac"]
-[ext_resource type="PackedScene" uid="uid://bqremqf04bosd" path="res://Scenes/Player_3.tscn" id="4_belge"]
+[ext_resource type="PackedScene" uid="uid://coxe2yxmasp8a" path="res://Scenes/Player_3.tscn" id="4_belge"]
 [ext_resource type="PackedScene" uid="uid://dondvddv0uflc" path="res://Scenes/Player_4.tscn" id="5_jvn4u"]
 
 [node name="4_player_SplitScreen" type="Control" unique_id=1461967619]
@@ -14,7 +14,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_pua0d")
+script = ExtResource("1_3gyt7")
 
 [node name="GridContainer" type="GridContainer" parent="." unique_id=1258858368]
 layout_mode = 1
@@ -45,31 +45,31 @@ render_target_update_mode = 4
 [node name="Node" type="Node2D" parent="GridContainer/SubViewportContainer/SubViewport1" unique_id=1123572725]
 
 [node name="player1" parent="GridContainer/SubViewportContainer/SubViewport1/Node" unique_id=444781210 instance=ExtResource("2_3gyt7")]
-position = Vector2(169, 132)
+position = Vector2(309, 248)
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="GridContainer/SubViewportContainer/SubViewport1/Node/player1" unique_id=1816991623]
 remote_path = NodePath("../../../Camera2D")
 
 [node name="player2" parent="GridContainer/SubViewportContainer/SubViewport1/Node" unique_id=377428219 instance=ExtResource("3_v3pac")]
-position = Vector2(946.4418, 104.04019)
+position = Vector2(388, 193)
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="GridContainer/SubViewportContainer/SubViewport1/Node/player2" unique_id=712159509]
 remote_path = NodePath("../../../../../SubViewportContainer2/SubViewport2/Camera2D2")
 
 [node name="player3" parent="GridContainer/SubViewportContainer/SubViewport1/Node" unique_id=1238793518 instance=ExtResource("4_belge")]
-position = Vector2(811, 154)
+position = Vector2(310, 194)
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="GridContainer/SubViewportContainer/SubViewport1/Node/player3" unique_id=829271869]
 remote_path = NodePath("../../../../../SubViewportContainer3/SubViewport3/Camera2D3")
 
 [node name="player4" parent="GridContainer/SubViewportContainer/SubViewport1/Node" unique_id=1301513449 instance=ExtResource("5_jvn4u")]
-position = Vector2(56, 136)
+position = Vector2(389, 251)
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="GridContainer/SubViewportContainer/SubViewport1/Node/player4" unique_id=2104077510]
 remote_path = NodePath("../../../../../SubViewportContainer4/SubViewport4/Camera2D4")
 
 [node name="Camera2D" type="Camera2D" parent="GridContainer/SubViewportContainer/SubViewport1" unique_id=350792292]
-position = Vector2(169, 132)
+position = Vector2(309, 248)
 
 [node name="Control" type="Control" parent="GridContainer/SubViewportContainer" unique_id=1502042547]
 layout_mode = 2
@@ -89,7 +89,7 @@ size = Vector2i(576, 328)
 render_target_update_mode = 4
 
 [node name="Camera2D2" type="Camera2D" parent="GridContainer/SubViewportContainer2/SubViewport2" unique_id=2021006341]
-position = Vector2(946.4418, 104.04019)
+position = Vector2(388, 193)
 
 [node name="Control" type="Control" parent="GridContainer/SubViewportContainer2" unique_id=800600535]
 layout_mode = 2
@@ -107,7 +107,7 @@ size = Vector2i(576, 324)
 render_target_update_mode = 4
 
 [node name="Camera2D3" type="Camera2D" parent="GridContainer/SubViewportContainer3/SubViewport3" unique_id=1986130002]
-position = Vector2(811, 154)
+position = Vector2(310, 194)
 
 [node name="Control" type="Control" parent="GridContainer/SubViewportContainer3" unique_id=37197413]
 layout_mode = 2
@@ -125,7 +125,7 @@ size = Vector2i(576, 324)
 render_target_update_mode = 4
 
 [node name="Camera2D4" type="Camera2D" parent="GridContainer/SubViewportContainer4/SubViewport4" unique_id=975494420]
-position = Vector2(56, 136)
+position = Vector2(389, 251)
 
 [node name="Control" type="Control" parent="GridContainer/SubViewportContainer4" unique_id=174033612]
 layout_mode = 2

@@ -117,7 +117,5 @@ public partial class players: CharacterBody2D
             balance += payCheck;
             GD.Print(balance);
         }
-
-            
     }
 }

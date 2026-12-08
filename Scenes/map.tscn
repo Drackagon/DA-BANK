@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://dbsly8gmeuwq0"]
 
 [ext_resource type="Texture2D" uid="uid://bj0xoa8uaopbt" path="res://Assets/Interior/Modern tiles_Free/Interiors_free/32x32/Room_Builder_free_32x32.png" id="3_myvm1"]
+[ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="3_p3ir5"]
 [ext_resource type="Script" uid="uid://qpuqpq12j1r6" path="res://Scripts/Bank1.cs" id="3_q0mm3"]
 [ext_resource type="Texture2D" uid="uid://bk26ivwtj8g0w" path="res://Assets/Buildings/Pngs/Building6.png" id="4_myvm1"]
 [ext_resource type="Texture2D" uid="uid://dkta5cne0x1q1" path="res://Assets/Interior/Modern tiles_Free/Interiors_free/32x32/Interiors_free_32x32.png" id="5_q0mm3"]
@@ -6057,6 +6058,9 @@ sources/1 = SubResource("TileSetAtlasSource_4c2oa")
 sources/2 = SubResource("TileSetAtlasSource_olcgw")
 
 [node name="Map" type="Node2D" unique_id=729446096]
+
+[node name="CharacterBody2D2" parent="." unique_id=444781210 instance=ExtResource("3_p3ir5")]
+position = Vector2(1210, 302)
 
 [node name="Bank" type="TileMapLayer" parent="." unique_id=1307975681]
 z_index = 1

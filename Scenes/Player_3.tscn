@@ -131,7 +131,6 @@ collision_layer = 2
 script = ExtResource("1_6drji")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=279392041]
-texture_filter = 1
 scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_nuy6j")
 animation = &"Idle"
@@ -140,8 +139,3 @@ autoplay = "Idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=143346130]
 position = Vector2(0.5, 5.25)
 shape = SubResource("RectangleShape2D_wxm5j")
-
-[node name="Timer" type="Timer" parent="." unique_id=852689103]
-wait_time = 5.0
-
-[connection signal="timeout" from="Timer" to="." method="payTick"]

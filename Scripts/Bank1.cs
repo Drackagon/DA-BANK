@@ -4,9 +4,11 @@ using DABank.Scripts;
 
 public partial class Bank1 : TileMapLayer
 {
+	public GameManager _gamemanager;
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
+		_gamemanager = GetNode<GameManager>("/root/GameManager");
 	}
 
 	public void EnterBank(Node2D body)
@@ -24,5 +26,9 @@ public partial class Bank1 : TileMapLayer
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
+		if (_gamemanager.Players.balance == 10000)
+		{
+			GetTree().ChangeSceneToFile("res://Scenes/map2.tscn");
+		}
 	}
-}
+}	

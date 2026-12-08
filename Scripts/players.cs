@@ -12,7 +12,7 @@ public partial class players : CharacterBody2D
 	public int balance = 1000;
 
 	[Export]
-	public int pay = 1;
+	public int pay = 0;
 
 	[Export]
 	public int DeviceId { get; set; } = 0;
@@ -40,7 +40,7 @@ public partial class players : CharacterBody2D
 	{
 		Timer payTimer = new Timer();
 		AddChild(payTimer);
-		payTimer.WaitTime = 5.0;
+		payTimer.WaitTime = 5.0f;
 		return payTimer;
 	}
 

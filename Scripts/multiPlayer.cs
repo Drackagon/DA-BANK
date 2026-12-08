@@ -6,7 +6,7 @@ public partial class multiPlayer : Button
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
-		Text = "Multi-Player";
+		Text = "4-Player";
 		Pressed += ButtonPressed;
 		GrabFocus();
 		

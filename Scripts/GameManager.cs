@@ -1,14 +1,30 @@
+
 using Godot;
-using System;
-using DABank.Scripts;
 
 public partial class GameManager : Node
 {
-	[Export]
-	public players Players;
-	
-	public override void _Ready()
+	public int TeamBalance { get; private set; } = 0;
+
+	public void AddTeamMoney(int amount)
 	{
-		GD.Print("Game Manager Ready");
+		if (amount <= 0)
+			return;
+
+		TeamBalance += amount;
+		GD.Print("Team Balance: $" + TeamBalance);
+	}
+
+	public bool SpendTeamMoney(int amount)
+	{
+		if (amount <= 0 || TeamBalance < amount)
+			return false;
+
+		TeamBalance -= amount;
+		return true;
+	}
+
+	public void ResetTeam()
+	{
+		TeamBalance = 0;
 	}
 }

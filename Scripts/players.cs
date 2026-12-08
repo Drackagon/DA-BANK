@@ -13,6 +13,10 @@ public partial class players : CharacterBody2D
 
 	[Export]
 	public int pay = 0;
+	
+	public int payCheck=25;
+	Public GameManager _gamemanager;
+	
 
 	[Export]
 	public int DeviceId { get; set; } = 0;
@@ -24,6 +28,8 @@ public partial class players : CharacterBody2D
 	private AnimatedSprite2D _animatedSprite;
 
 	public override void _Ready()
+	AddToGroup("bank_players");
+	_gamemanager = GetNode<GameManager>("/root/GameManager");
 	{
 		AddToGroup("bank_players");
 

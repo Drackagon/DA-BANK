@@ -109,12 +109,13 @@ public partial class players : CharacterBody2D
 		MoveAndSlide();
 	}
 
-	public void payTick()
-	{
-		if (pay >= 1)
-		{
-			balance += 25;
-			GD.Print(Name + " balance: $" + balance);
-		}
-	}
+    public void payTick()
+    {
+        if (pay >= 1)
+        {
+            GD.Print("Pay = True");
+            balance += payCheck;
+            GD.Print(balance);
+        }
+    }
 }

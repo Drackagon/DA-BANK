@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://by4urdpks3qcm" path="res://Assets/Player/atlas/village_man_walk_up.png" id="3_701bs"]
 [ext_resource type="Texture2D" uid="uid://brtircmum7g7d" path="res://Assets/Player/atlas/village_man_walk_right.png" id="3_um20x"]
 [ext_resource type="Texture2D" uid="uid://c3xq56xj0m5e6" path="res://Assets/Player/atlas/village_man_idle_up.png" id="4_701bs"]
+[ext_resource type="PackedScene" uid="uid://by50ldw1wfafb" path="res://Scenes/BankPlayerUI.tscn" id="7_701bs"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xc2ir"]
 atlas = ExtResource("1_456kv")
@@ -205,5 +206,9 @@ zoom = Vector2(1.5, 1.5)
 
 [node name="Timer" type="Timer" parent="." unique_id=1610594678]
 wait_time = 5.0
+
+[node name="BankPlayerUi" parent="." unique_id=1289393481 instance=ExtResource("7_701bs")]
+
+[node name="BankPlayerUI" type="CanvasLayer" parent="BankPlayerUi" unique_id=400652619]
 
 [connection signal="timeout" from="Timer" to="." method="payTick"]

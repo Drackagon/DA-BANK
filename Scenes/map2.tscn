@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://cl2aj5xkv1svk"]
+[gd_scene format=4 uid="uid://bbn6gx222kg01"]
 
 [ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="1_wesmn"]
 [ext_resource type="Texture2D" uid="uid://bk26ivwtj8g0w" path="res://Assets/Buildings/Pngs/Building6.png" id="2_7sy4k"]

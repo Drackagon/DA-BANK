@@ -1,13 +1,6 @@
-[gd_scene format=3 uid="uid://by50ldw1wfafb"]
+[gd_scene format=3 uid="uid://ystp4ywvyeo1"]
 
-[node name="BankPlayerUI" type="Node2D" unique_id=1289393481]
+[ext_resource type="Script" uid="uid://dnq4twa01us4c" path="res://Scripts/BankPlayerUi.cs" id="1_psq7s"]
 
-[node name="BankPlayerUI" type="CanvasLayer" parent="." unique_id=453984670]
-
-[node name="Button" type="Button" parent="BankPlayerUI" unique_id=1060023104]
-offset_right = 8.0
-offset_bottom = 8.0
-
-[node name="Label" type="Label" parent="BankPlayerUI" unique_id=1576083853]
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="BankPlayerUi" type="Node2D" unique_id=1289393481]
+script = ExtResource("1_psq7s")

@@ -72,6 +72,11 @@ script = ExtResource("5_w3qu4")
 
 [node name="ProgressBar" type="ProgressBar" parent="Control" unique_id=487894493]
 layout_mode = 0
-offset_right = 279.0
-offset_bottom = 27.0
+offset_left = 862.0
+offset_top = 11.0
+offset_right = 1141.0
+offset_bottom = 38.0
+min_value = 1000.0
+max_value = 2000.0
 step = 1.0
+value = 1000.0

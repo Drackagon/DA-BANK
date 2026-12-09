@@ -22,11 +22,19 @@ public partial class Bank1 : TileMapLayer
 			players.pay += 1;
 		}
 	}
-
+	
+	public void EnterUpgrade(Node2D body)
+	{
+		if (body is players)
+		{
+				
+		}
+	}
+	
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
-		if (_gamemanager.Players.balance == 10000)
+		if (_gamemanager._player.balance == 10000)
 		{
 			GetTree().ChangeSceneToFile("res://Scenes/map2.tscn");
 		}

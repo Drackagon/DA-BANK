@@ -3,7 +3,7 @@ using System;
 
 public partial class Control : Godot.Control
 {
-    
+	
 	public ProgressBar _progressBar;
 	public GameManager _gamemanager;
 	

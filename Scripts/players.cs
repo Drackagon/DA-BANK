@@ -1,50 +1,34 @@
-
 using Godot;
 
 namespace DABank.Scripts;
 
-public partial class players : CharacterBody2D
+public partial class players: CharacterBody2D
 {
-	public const float Speed = 300.0f;
+	public float Speed = 300.0f;
 	public const float Deadzone = 0.2f;
 
-	[Export]
-	public int balance = 1000;
-
-	[Export]
+	public int balance = 0;
+	public int payCheck = 25;
 	public int pay = 0;
 	
-	public int payCheck=25;
-	Public GameManager _gamemanager;
-	
-
 	[Export]
 	public int DeviceId { get; set; } = 0;
 
-	public int apexShares = 0;
-	public int novaShares = 0;
-	public int velaShares = 0;
-
 	private AnimatedSprite2D _animatedSprite;
+	public GameManager _gamemanager;
 
 	public override void _Ready()
-	AddToGroup("bank_players");
-	_gamemanager = GetNode<GameManager>("/root/GameManager");
 	{
-		AddToGroup("bank_players");
-
+		_gamemanager = GetNode<GameManager>("/root/GameManager");
+		_gamemanager._player = this;
+		
+		GD.Print(DeviceId);
 		_animatedSprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
-
-		Timer payTimer = PayTime();
-		payTimer.Timeout += payTick;
-		payTimer.Start();
-
-		GD.Print(Name + " controller: " + DeviceId);
 	}
 
 	public Timer PayTime()
 	{
-		Timer payTimer = new Timer();
+		var payTimer = new Timer();
 		AddChild(payTimer);
 		payTimer.WaitTime = 5.0f;
 		return payTimer;
@@ -52,6 +36,7 @@ public partial class players : CharacterBody2D
 
 	public override void _PhysicsProcess(double delta)
 	{
+		
 		Vector2 velocity = Velocity;
 
 		Vector2 direction = new Vector2(
@@ -100,6 +85,15 @@ public partial class players : CharacterBody2D
 			}
 		}
 
+		if (Input.IsActionPressed("sprint"))
+		{
+			Speed = 500.0f;
+		}
+		else
+		{
+			Speed = 300.0f;
+		}
+
 		if (direction != Vector2.Zero)
 		{
 			velocity.X = direction.X * Speed;
@@ -115,12 +109,13 @@ public partial class players : CharacterBody2D
 		MoveAndSlide();
 	}
 
-	public void payTick()
-	{
-		if (pay >= 1)
-		{
-			balance += 25;
-			GD.Print(Name + " balance: $" + balance);
-		}
-	}
+    public void payTick()
+    {
+        if (pay >= 1)
+        {
+            GD.Print("Pay = True");
+            balance += payCheck;
+            GD.Print(balance);
+        }
+    }
 }

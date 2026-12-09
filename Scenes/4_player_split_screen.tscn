@@ -18,12 +18,10 @@ script = ExtResource("1_3gyt7")
 
 [node name="GridContainer" type="GridContainer" parent="." unique_id=1258858368]
 layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_top = -330.0
-offset_right = 1156.0
-offset_bottom = 330.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
 grow_vertical = 2
 columns = 2
 
@@ -37,7 +35,7 @@ stretch = true
 [node name="SubViewport1" type="SubViewport" parent="GridContainer/SubViewportContainer" unique_id=77374452]
 unique_name_in_owner = true
 handle_input_locally = false
-size = Vector2i(576, 328)
+size = Vector2i(576, 324)
 render_target_update_mode = 4
 
 [node name="Map" parent="GridContainer/SubViewportContainer/SubViewport1" unique_id=729446096 instance=ExtResource("2_v3pac")]
@@ -85,11 +83,12 @@ stretch = true
 
 [node name="SubViewport2" type="SubViewport" parent="GridContainer/SubViewportContainer2" unique_id=699164624]
 handle_input_locally = false
-size = Vector2i(576, 328)
+size = Vector2i(576, 324)
 render_target_update_mode = 4
 
 [node name="Camera2D2" type="Camera2D" parent="GridContainer/SubViewportContainer2/SubViewport2" unique_id=2021006341]
 position = Vector2(388, 193)
+zoom = Vector2(1.4, 1.4)
 
 [node name="Control" type="Control" parent="GridContainer/SubViewportContainer2" unique_id=800600535]
 layout_mode = 2
@@ -108,6 +107,7 @@ render_target_update_mode = 4
 
 [node name="Camera2D3" type="Camera2D" parent="GridContainer/SubViewportContainer3/SubViewport3" unique_id=1986130002]
 position = Vector2(310, 194)
+zoom = Vector2(1.4, 1.4)
 
 [node name="Control" type="Control" parent="GridContainer/SubViewportContainer3" unique_id=37197413]
 layout_mode = 2
@@ -126,6 +126,7 @@ render_target_update_mode = 4
 
 [node name="Camera2D4" type="Camera2D" parent="GridContainer/SubViewportContainer4/SubViewport4" unique_id=975494420]
 position = Vector2(389, 251)
+zoom = Vector2(1.4, 1.4)
 
 [node name="Control" type="Control" parent="GridContainer/SubViewportContainer4" unique_id=174033612]
 layout_mode = 2

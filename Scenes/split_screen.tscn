@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://b5pw2dix03ifb"]
 
-[ext_resource type="Script" uid="uid://cyclsq2jedd2m" path="res://Scripts/SplitScreen.cs" id="1_aduwd"]
+[ext_resource type="Script" uid="uid://bgdrx2l1vvfn1" path="res://Scripts/SplitScreen.cs" id="1_aduwd"]
 [ext_resource type="PackedScene" uid="uid://dbsly8gmeuwq0" path="res://Scenes/map.tscn" id="2_6bo31"]
 [ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="3_fpv3g"]
 [ext_resource type="PackedScene" uid="uid://bddtakrvwks4o" path="res://Scenes/Player_2.tscn" id="4_s0jen"]
+[ext_resource type="Script" uid="uid://4aj7afi6ws46" path="res://Scripts/Control.cs" id="5_w3qu4"]
 
 [node name="2_player_SplitScreen" type="CanvasLayer" unique_id=423324856]
 script = ExtResource("1_aduwd")
@@ -61,3 +62,16 @@ render_target_update_mode = 4
 
 [node name="Camera2D2" type="Camera2D" parent="GridContainer/SubViewportContainer2/SubViewport2" unique_id=2021006341]
 position = Vector2(819, 254)
+
+[node name="Control" type="Control" parent="." unique_id=2000114610]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_w3qu4")
+
+[node name="ProgressBar" type="ProgressBar" parent="Control" unique_id=487894493]
+layout_mode = 0
+offset_right = 279.0
+offset_bottom = 27.0
+step = 1.0

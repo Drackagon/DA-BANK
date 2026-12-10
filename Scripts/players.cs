@@ -7,7 +7,7 @@ public partial class players: CharacterBody2D
 	public float Speed = 300.0f;
 	public const float Deadzone = 0.2f;
 
-	public int balance = 1000;
+	public int balance = 0;
 	public int payCheck = 25;
 	public int pay = 0;
 	
@@ -36,8 +36,6 @@ public partial class players: CharacterBody2D
 
 	public override void _PhysicsProcess(double delta)
 	{
-		
-		
 		
 		Vector2 velocity = Velocity;
 
@@ -89,7 +87,7 @@ public partial class players: CharacterBody2D
 
 		if (Input.IsActionPressed("sprint"))
 		{
-			Speed = 800.0f;
+			Speed = 500.0f;
 		}
 		else
 		{

@@ -10,7 +10,7 @@ public partial class Control : Godot.Control
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
-		_progressBar = GetNode<ProgressBar>("ProgressBar");
+		_progressBar = GetChild<ProgressBar>(0);
 		_gamemanager = GetNode<GameManager>("/root/GameManager");
 	}
 

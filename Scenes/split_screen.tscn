@@ -4,6 +4,43 @@
 [ext_resource type="PackedScene" uid="uid://dbsly8gmeuwq0" path="res://Scenes/map.tscn" id="2_6bo31"]
 [ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="3_fpv3g"]
 [ext_resource type="PackedScene" uid="uid://bddtakrvwks4o" path="res://Scenes/Player_2.tscn" id="4_s0jen"]
+[ext_resource type="Script" uid="uid://cyo7e184fabpo" path="res://Scripts/Ui2Player.cs" id="5_w3qu4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w3qu4"]
+bg_color = Color(0.15127608, 0.15127608, 0.15127605, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xbp2f"]
+bg_color = Color(0.12898272, 0.40812406, 0.08487702, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wxm5j"]
+bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 10.0
 
 [node name="2_player_SplitScreen" type="CanvasLayer" unique_id=423324856]
 script = ExtResource("1_aduwd")
@@ -62,3 +99,59 @@ render_target_update_mode = 4
 [node name="Camera2D2" type="Camera2D" parent="GridContainer/SubViewportContainer2/SubViewport2" unique_id=2021006341]
 position = Vector2(819, 254)
 zoom = Vector2(1.4, 1.4)
+
+[node name="UI" type="Control" parent="." unique_id=897972284 node_paths=PackedStringArray("_progressBar", "_timeLeft", "_timer")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+script = ExtResource("5_w3qu4")
+_progressBar = NodePath("ProgressBar")
+_timeLeft = NodePath("TimeElapsed")
+_timer = NodePath("TimeElapsed/Timer")
+
+[node name="ProgressBar" type="ProgressBar" parent="UI" unique_id=2022147250]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -141.5
+offset_top = -13.5
+offset_right = 141.5
+offset_bottom = 13.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.95, 0.95, 0.95, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 14
+theme_override_styles/background = SubResource("StyleBoxFlat_w3qu4")
+theme_override_styles/fill = SubResource("StyleBoxFlat_xbp2f")
+min_value = 1000.0
+max_value = 2000.0
+step = 1.0
+value = 1000.0
+
+[node name="TimeElapsed" type="Label" parent="UI" unique_id=1815752086]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 157.0
+offset_top = -13.0
+offset_right = 302.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_styles/normal = SubResource("StyleBoxFlat_wxm5j")
+text = "Time Left: mm:ss"
+
+[node name="Timer" type="Timer" parent="UI/TimeElapsed" unique_id=2052518231]
+wait_time = 200.0
+one_shot = true

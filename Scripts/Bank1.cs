@@ -28,7 +28,7 @@ public partial class Bank1 : TileMapLayer
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
-		if (_gamemanager._player.balance >= 1000)
+		if (_gamemanager._player.balance >= 2000)
 		{
 			GetTree().ChangeSceneToFile("res://Scenes/map2.tscn");
 		}

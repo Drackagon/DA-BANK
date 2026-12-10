@@ -213,6 +213,4 @@ script = null
 
 [node name="BankPlayerUI" type="CanvasLayer" parent="BankPlayerUi" unique_id=400652619]
 
-[node name="Node" type="Node" parent="." unique_id=550923706]
-
 [connection signal="timeout" from="Timer" to="." method="payTick"]

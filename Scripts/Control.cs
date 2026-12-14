@@ -14,7 +14,7 @@ public partial class Control : Godot.Control
 		_gamemanager = GetNode<GameManager>("/root/GameManager");
 	}
 
-	// Called every frame. 'delta' is the elapsed time since the previous frame.
+	// Called every frame.  hi 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
 		_progressBar.Value += _gamemanager._player.balance;

@@ -7,7 +7,7 @@ public partial class players: CharacterBody2D
 	public float Speed = 300.0f;
 	public const float Deadzone = 0.2f;
 
-	public int balance = 0;
+	public int balance = 1000;
 	public int payCheck = 25;
 	public int pay = 0;
 	

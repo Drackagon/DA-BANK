@@ -5,6 +5,24 @@
 [ext_resource type="PackedScene" uid="uid://c37uekc3y2in1" path="res://Scenes/Player_1.tscn" id="3_fpv3g"]
 [ext_resource type="PackedScene" uid="uid://bddtakrvwks4o" path="res://Scenes/Player_2.tscn" id="4_s0jen"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wxm5j"]
+bg_color = Color(0.099985994, 0.099985994, 0.099985994, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fesx7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_20dwi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5o43"]
+
 [node name="2_player_SplitScreen" type="CanvasLayer" unique_id=423324856]
 script = ExtResource("1_aduwd")
 
@@ -62,3 +80,61 @@ render_target_update_mode = 4
 [node name="Camera2D2" type="Camera2D" parent="GridContainer/SubViewportContainer2/SubViewport2" unique_id=2021006341]
 position = Vector2(819, 254)
 zoom = Vector2(1.4, 1.4)
+
+[node name="GameUI" type="Control" parent="." unique_id=2038567487]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1155.0
+offset_bottom = 648.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel" type="Panel" parent="GameUI" unique_id=1060956484]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -341.5
+offset_top = -20.0
+offset_right = 341.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wxm5j")
+
+[node name="TeamBalance" type="Label" parent="GameUI/Panel" unique_id=16270386]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 11.0
+offset_top = -12.0
+offset_right = -446.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_fesx7")
+
+[node name="TeamProgress" type="ProgressBar" parent="GameUI/Panel" unique_id=1037883008]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 239.0
+offset_top = -13.5
+offset_right = -211.0
+offset_bottom = 13.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_20dwi")
+
+[node name="TimerLabel" type="Label" parent="GameUI/Panel" unique_id=1101867681]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 8.0
+offset_right = 674.0
+offset_bottom = 33.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5o43")

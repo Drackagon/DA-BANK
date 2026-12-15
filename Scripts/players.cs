@@ -6,7 +6,9 @@ public partial class players: CharacterBody2D
 {
 	public float Speed = 300.0f;
 	public const float Deadzone = 0.2f;
-
+	public int SharesOwned = 0;
+	public float AverageShareCost = 0.0f;
+	public bool TradingTerminalOpen = false;
 	public int balance = 0;
 	public int payCheck = 25;
 	public int pay = 0;
@@ -36,7 +38,12 @@ public partial class players: CharacterBody2D
 
 	public override void _PhysicsProcess(double delta)
 	{
-		
+		if (TradingTerminalOpen)
+		{
+			Velocity = Vector2.Zero;
+			_animatedSprite.Play("idle");
+			return;
+		}
 		Vector2 velocity = Velocity;
 
 		Vector2 direction = new Vector2(

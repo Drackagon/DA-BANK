@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://by50ldw1wfafb"]
+
+[ext_resource type="Script" path="res://Scripts/BankPlayerUi.cs" id="1_psq7s"]
+
+[node name="BankPlayerUi" type="Node2D" unique_id=1289393481]
+script = ExtResource("1_psq7s")

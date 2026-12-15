@@ -17,11 +17,11 @@ public partial class Bank1 : TileMapLayer
 		if (body is players)
 		{
 			GD.Print("Player 1 entered");
-			body.Position = new Vector2(3000.0f, 75.0f);
+			body.Position = new Vector2(3050.0f, 75.0f);
 			players players = (players)body;
-			players.GetChild<Timer>(-1).Start();
-			players.payCheck = 25;
-			players.pay += 1;
+			_gamemanager._player.GetNode<Timer>("Timer").Start();
+			_gamemanager._player.payCheck = 25;
+			_gamemanager._player.pay += 1;
 		}
 	}
 

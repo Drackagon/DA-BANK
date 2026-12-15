@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://s1y7su74vicc"]
 
 [ext_resource type="Script" uid="uid://f7hu8lrqtfob" path="res://Scripts/singlePlayer.cs" id="1_28flt"]
+[ext_resource type="Texture2D" uid="uid://bmie1j87w27g1" path="res://Assets/ProgressTextures/Pixel-Art Bank in a Mountain Landscape.png" id="1_ce3w2"]
 [ext_resource type="Script" uid="uid://bbbk3ijyvqh3n" path="res://Scripts/multiPlayer.cs" id="2_48xlc"]
+[ext_resource type="FontFile" uid="uid://bb4gkje326ovy" path="res://Fonts/Ga_Maamli/GaMaamli-Regular.ttf" id="4_n45e2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ehe0"]
 draw_center = false
@@ -30,6 +32,12 @@ corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 
 [node name="mainMenu" type="Node2D" unique_id=1395308694]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1839879011]
+offset_right = 1156.0
+offset_bottom = 651.0
+texture = ExtResource("1_ce3w2")
+expand_mode = 5
 
 [node name="Control" type="Control" parent="." unique_id=875288539]
 layout_mode = 3
@@ -68,3 +76,13 @@ mouse_default_cursor_shape = 2
 theme_override_styles/focus = SubResource("StyleBoxFlat_ce3w2")
 text = "4-Player"
 script = ExtResource("2_48xlc")
+
+[node name="Label" type="Label" parent="." unique_id=500056368]
+offset_left = 371.0
+offset_top = 92.0
+offset_right = 786.0
+offset_bottom = 230.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_n45e2")
+theme_override_font_sizes/font_size = 110
+text = "DA- BANK"

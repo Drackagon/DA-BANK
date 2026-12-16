@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://3jtsltxl8kfg"]
+[gd_scene format=3 uid="uid://yiqbqdpokt26"]
 
 [ext_resource type="Script" uid="uid://c1bru3bp4pqdi" path="res://Scripts/TradingTerminal.cs" id="1_botfq"]
 
@@ -65,14 +65,22 @@ layout_mode = 2
 [node name="TradeRow" type="HBoxContainer" parent="MainPanel/MarginContainer/VBoxContainer" unique_id=1608917018]
 layout_mode = 2
 
-[node name="LineEdit" type="LineEdit" parent="MainPanel/MarginContainer/VBoxContainer/TradeRow" unique_id=1783250527]
+[node name="QuantityInput" type="LineEdit" parent="MainPanel/MarginContainer/VBoxContainer/TradeRow" unique_id=1783250527]
 layout_mode = 2
+placeholder_text = "Quantity"
 
-[node name="Button" type="Button" parent="MainPanel/MarginContainer/VBoxContainer/TradeRow" unique_id=1974006655]
+[node name="BuyButton" type="Button" parent="MainPanel/MarginContainer/VBoxContainer/TradeRow" unique_id=1974006655]
 layout_mode = 2
+text = "BUY"
+
+[node name="SellButton" type="Button" parent="MainPanel/MarginContainer/VBoxContainer/TradeRow" unique_id=284749217]
+layout_mode = 2
+text = "SELL"
 
 [node name="MessageLabel" type="Label" parent="MainPanel/MarginContainer/VBoxContainer" unique_id=916105376]
 layout_mode = 2
+text = "Welcome to DA-BANK Investing."
 
 [node name="CloseButton" type="Button" parent="MainPanel/MarginContainer/VBoxContainer" unique_id=25481180]
 layout_mode = 2
+text = "CLOSE TERMINAL"

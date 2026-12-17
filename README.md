@@ -10,7 +10,14 @@ Have a tycoon style bank that can be upgraded over time.
 Need to be able to invest the money made from the bank to make more money.
 By the end of the session who ever has the highest amount of money wins
 
+Where to find certain features -->
+
+
+
 OOP Concepts -->
+
+Encapsulation:
+
 
 
 
@@ -22,10 +29,10 @@ Player4 : players
 
 Roles --> 
 
-Mintash: Contributed to mainly working on the player and investing aspect of the game, building the map, made the game interface, 
+Mintash: Contributed to mainly working on the player and investing aspect of the game, building the map, made the game interface, contributed mostly to the programming aspect
 
-Jaskareet: Contributed to assisting with the player, investing, and upgrading aspect of the game, 
+Jaskareet: Contributed to assisting with the player, investing, and upgrading aspect of the game, contributed to programming
 
-Harsimarjit: Contributed mostly with the split screen and the split screen interface, contributed to getting assets
+Harsimarjit: Contributed mostly with the split screen and the split screen interface, contributed to getting assets, contributed to most programming in split screen,
 
-John: Assisted with split screen, contributed to getting assets
+John: Assisted with split screen, contributed to getting assets, contributed to some programming in the split screen, 

@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://s1y7su74vicc"]
 
-[ext_resource type="Script" uid="uid://f7hu8lrqtfob" path="res://Scripts/singlePlayer.cs" id="1_28flt"]
-[ext_resource type="Script" uid="uid://bbbk3ijyvqh3n" path="res://Scripts/multiPlayer.cs" id="2_48xlc"]
+[ext_resource type="Texture2D" uid="uid://bmie1j87w27g1" path="res://Assets/ProgressTextures/Pixel-Art Bank in a Mountain Landscape.png" id="1_1ehe0"]
+[ext_resource type="Script" uid="uid://f7hu8lrqtfob" path="res://Scripts/TwoPlayer.cs" id="2_1ehe0"]
+[ext_resource type="Script" uid="uid://bbbk3ijyvqh3n" path="res://Scripts/FourPlayer.cs" id="3_ce3w2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ehe0"]
 draw_center = false
@@ -42,29 +43,45 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 metadata/_edit_use_anchors_ = true
 
-[node name="singlePlayer" type="Button" parent="Control" unique_id=1636486057]
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=1029531866]
+layout_mode = 0
+offset_right = 1158.0
+offset_bottom = 655.0
+texture = ExtResource("1_1ehe0")
+expand_mode = 1
+
+[node name="TwoPlayer" type="Button" parent="Control" unique_id=1636486057]
 clip_contents = true
 layout_mode = 1
 offset_left = 476.0
 offset_top = 248.0
 offset_right = 676.0
 offset_bottom = 291.0
-focus_neighbor_bottom = NodePath("../multiPlayer")
+focus_neighbor_bottom = NodePath("../FourPlayer")
 mouse_default_cursor_shape = 2
 theme_override_styles/focus = SubResource("StyleBoxFlat_1ehe0")
 text = "2-Player"
-script = ExtResource("1_28flt")
+script = ExtResource("2_1ehe0")
 metadata/_edit_use_anchors_ = true
 
-[node name="multiPlayer" type="Button" parent="Control" unique_id=836935347]
+[node name="FourPlayer" type="Button" parent="Control" unique_id=836935347]
 clip_contents = true
 layout_mode = 1
 offset_left = 476.0
 offset_top = 310.0
 offset_right = 676.0
 offset_bottom = 353.0
-focus_neighbor_top = NodePath("../singlePlayer")
+focus_neighbor_top = NodePath("../TwoPlayer")
 mouse_default_cursor_shape = 2
 theme_override_styles/focus = SubResource("StyleBoxFlat_ce3w2")
 text = "4-Player"
-script = ExtResource("2_48xlc")
+script = ExtResource("3_ce3w2")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1661168086]
+offset_left = 454.0
+offset_top = 150.0
+offset_right = 721.0
+offset_bottom = 233.0
+theme_override_font_sizes/font_size = 60
+text = "DA-BANK"

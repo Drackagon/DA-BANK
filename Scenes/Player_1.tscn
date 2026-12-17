@@ -191,6 +191,7 @@ collision_layer = 2
 script = ExtResource("1_um20x")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=767104151]
+texture_filter = 1
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_nuy6j")
 animation = &"Idle"
@@ -199,9 +200,6 @@ autoplay = "Idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=725517325]
 position = Vector2(0, 6)
 shape = SubResource("RectangleShape2D_3wyh8")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=361845237]
-zoom = Vector2(1.5, 1.5)
 
 [node name="Timer" type="Timer" parent="." unique_id=1610594678]
 wait_time = 5.0

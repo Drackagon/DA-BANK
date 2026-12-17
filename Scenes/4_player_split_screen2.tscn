@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://bgdsndmpefy6h" path="res://Scenes/map2.tscn" id="6_48hqt"]
 [ext_resource type="Script" uid="uid://b4wj4aff3magc" path="res://Scripts/GameUI2.cs" id="7_m3lti"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v7q67"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m3lti"]
 bg_color = Color(0.099985994, 0.099985994, 0.099985994, 1)
 border_width_left = 2
 border_width_top = 2
@@ -20,7 +20,7 @@ corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ww4kl"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v7q67"]
 content_margin_left = 10.0
 bg_color = Color(0.09803922, 0.09803922, 0.09803922, 1)
 border_width_left = 1
@@ -33,7 +33,7 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0mjsu"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ww4kl"]
 bg_color = Color(0.09803922, 0.09803922, 0.09803922, 1)
 border_width_left = 1
 border_width_top = 1
@@ -45,7 +45,7 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yg7jf"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0mjsu"]
 bg_color = Color(0.1106926, 0.35259566, 0, 1)
 border_width_left = 1
 border_width_top = 1
@@ -57,7 +57,7 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5w5v4"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yg7jf"]
 content_margin_left = 24.0
 bg_color = Color(0.09803922, 0.09803922, 0.09803922, 1)
 border_width_left = 1
@@ -196,7 +196,7 @@ layout_mode = 2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="GridContainer" unique_id=339537081]
 
-[node name="GameUI4Player" type="Control" parent="." unique_id=305064303 node_paths=PackedStringArray("Balance", "Progress", "TimerLabel", "TimerNode")]
+[node name="GameUI2" type="Control" parent="." unique_id=1997319324 node_paths=PackedStringArray("Balance", "Progress", "TimerLabel", "TimerNode")]
 anchors_preset = 0
 offset_right = 1155.0
 offset_bottom = 648.0
@@ -207,7 +207,7 @@ TimerLabel = NodePath("Panel/TimerLabel")
 TimerNode = NodePath("Panel/TimerLabel/Timer")
 metadata/_edit_use_anchors_ = true
 
-[node name="Panel" type="Panel" parent="GameUI4Player" unique_id=1097725697]
+[node name="Panel" type="Panel" parent="GameUI2" unique_id=350113580]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -220,9 +220,9 @@ offset_right = 341.5
 offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_v7q67")
+theme_override_styles/panel = SubResource("StyleBoxFlat_m3lti")
 
-[node name="TeamBalance" type="Label" parent="GameUI4Player/Panel" unique_id=824498437]
+[node name="TeamBalance" type="Label" parent="GameUI2/Panel" unique_id=1704125074]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -234,10 +234,10 @@ offset_right = -533.0
 offset_bottom = 13.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_ww4kl")
+theme_override_styles/normal = SubResource("StyleBoxFlat_v7q67")
 text = "Balance: $"
 
-[node name="TeamProgress" type="ProgressBar" parent="GameUI4Player/Panel" unique_id=1042387511]
+[node name="TeamProgress" type="ProgressBar" parent="GameUI2/Panel" unique_id=772056655]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -249,26 +249,27 @@ offset_right = -184.0
 offset_bottom = 13.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/background = SubResource("StyleBoxFlat_0mjsu")
-theme_override_styles/fill = SubResource("StyleBoxFlat_yg7jf")
-max_value = 10000.0
+theme_override_styles/background = SubResource("StyleBoxFlat_ww4kl")
+theme_override_styles/fill = SubResource("StyleBoxFlat_0mjsu")
+min_value = 1000.0
+max_value = 2000.0
 value = 1000.0
 
-[node name="TimerLabel" type="Label" parent="GameUI4Player/Panel" unique_id=1718102277]
+[node name="TimerLabel" type="Label" parent="GameUI2/Panel" unique_id=754727863]
 layout_mode = 0
 offset_left = 501.0
 offset_top = 8.0
 offset_right = 672.0
 offset_bottom = 33.0
-theme_override_styles/normal = SubResource("StyleBoxFlat_5w5v4")
+theme_override_styles/normal = SubResource("StyleBoxFlat_yg7jf")
 text = "Time Left: 00:00"
 
-[node name="Timer" type="Timer" parent="GameUI4Player/Panel/TimerLabel" unique_id=719782000]
-wait_time = 600.0
+[node name="Timer" type="Timer" parent="GameUI2/Panel/TimerLabel" unique_id=1917918240]
+wait_time = 220.0
 one_shot = true
 autostart = true
 
-[node name="TeamGoal" type="Label" parent="GameUI4Player/Panel" unique_id=825523039]
+[node name="TeamGoal" type="Label" parent="GameUI2/Panel" unique_id=383550109]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -280,5 +281,5 @@ offset_right = -411.0
 offset_bottom = 13.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_ww4kl")
-text = "Goal: $10,000"
+theme_override_styles/normal = SubResource("StyleBoxFlat_v7q67")
+text = "Goal: $10000"

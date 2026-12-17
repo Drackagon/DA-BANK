@@ -42,7 +42,7 @@ public partial class GameUI : Control
 		{
 			if (_gameManager.SelectedGameMode == GameMode.TwoPlayer)
 			{
-				GetTree().ChangeSceneToFile("res://Scenes/split_screen.tscn");
+				GetTree().ChangeSceneToFile("res://Scenes/2_player_split_screen2.tscn");
 			}
 			else if (_gameManager.SelectedGameMode == GameMode.FourPlayer)
 			{

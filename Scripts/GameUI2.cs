@@ -38,10 +38,10 @@ public partial class GameUI2 : Control
 				GetTree().ChangeSceneToFile("res://Scenes/main_menu.tscn");
 				GD.Print("Game Over");
 			}
-			else if ((timeRemaining <= 0 && Progress.Value >= GoalInt) || (timeRemaining > 0 && Progress.Value >= GoalInt) )
+			else if (Progress.Value >= GoalInt && timeRemaining > 0)
 			{
-				GetTree().ChangeSceneToFile("res://Scenes/4_player_split_screen2.tscn");
-				GD.Print("You Won");
+				GetTree().ChangeSceneToFile("res://Scenes/main_menu.tscn");
+				GD.Print("Goal Reached!");
 			}
 		}
 }

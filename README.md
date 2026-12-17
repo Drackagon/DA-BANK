@@ -12,6 +12,8 @@ By the end of the session who ever has the highest amount of money wins
 
 OOP Concepts -->
 
+
+
 Inheritance:        
 Player1 : players
 Player2 : players
@@ -20,11 +22,10 @@ Player4 : players
 
 Roles --> 
 
-Mintash > 
+Mintash: Contributed to mainly working on the player and investing aspect of the game, building the map, made the game interface, 
 
-Jaskareet >
+Jaskareet: Contributed to assisting with the player, investing, and upgrading aspect of the game, 
 
-Harsimarjit >
+Harsimarjit: Contributed mostly with the split screen and the split screen interface, contributed to getting assets
 
-John > 
-
+John: Assisted with split screen, contributed to getting assets

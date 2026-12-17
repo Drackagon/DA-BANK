@@ -265,7 +265,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_i6c6y")
 text = "Time Left: 00:00"
 
 [node name="Timer" type="Timer" parent="GameUI4Player/Panel/TimerLabel" unique_id=1834121422]
-wait_time = 300.0
+wait_time = 220.0
 one_shot = true
 autostart = true
 

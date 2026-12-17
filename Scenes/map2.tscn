@@ -355,6 +355,9 @@ texture = ExtResource("2_7sy4k")
 sources/0 = SubResource("TileSetAtlasSource_2aecq")
 sources/1 = SubResource("TileSetAtlasSource_ietj0")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qke16"]
+size = Vector2(209, 229)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q0mm3"]
 texture = ExtResource("4_2aecq")
 11:0/0 = 0
@@ -6223,6 +6226,12 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_wxm5j")
 text = "Go Left to upgrade skills"
 fit_content = true
 scroll_active = false
+
+[node name="TradingTerminal" type="Area2D" parent="Bank2" unique_id=209977319]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bank2/TradingTerminal" unique_id=1071197178]
+position = Vector2(2538.5, 32.5)
+shape = SubResource("RectangleShape2D_qke16")
 
 [node name="Backdrop" type="TileMapLayer" parent="." unique_id=1306493937]
 z_index = -2

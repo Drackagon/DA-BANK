@@ -11,7 +11,7 @@ bg_color = Color(0.2229895, 0.699591, 0.46739906, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fjkkg"]
 bg_color = Color(0.65651333, 0.15204895, 0.094650514, 1)
 
-[node name="Control" type="Control" unique_id=108477437]
+[node name="Trading Terminal" type="Control" unique_id=108477437]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

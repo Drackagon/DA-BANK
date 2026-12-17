@@ -27,7 +27,11 @@ public partial class Bank1 : TileMapLayer
 
 	public void EnterComputer(Node2D body)
 	{
-		
+		if (body is players)
+		{
+			GD.Print("Player entered");
+			
+		}
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.

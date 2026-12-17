@@ -5924,7 +5924,7 @@ scale = Vector2(0.4, 0.4)
 theme_override_colors/default_color = Color(0.103743516, 0.10374353, 0.103743516, 1)
 theme_override_font_sizes/normal_font_size = 16
 theme_override_styles/normal = SubResource("StyleBoxFlat_wxm5j")
-text = "Go Left to upgrade skills"
+text = "Go Left to invest"
 fit_content = true
 scroll_active = false
 

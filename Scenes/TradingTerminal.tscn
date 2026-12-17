@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bv1kmnxegkdos"]
 
-[ext_resource type="Texture2D" uid="uid://dahhcwccv8ujk" path="res://Assets/Trading/trading_assets_preview.png" id="1_0fbet"]
+[ext_resource type="Script" uid="uid://binpl386dxwjh" path="res://Scripts/TradingTerminal.cs" id="1_botfq"]
+[ext_resource type="Texture2D" uid="uid://dahhcwccv8ujk" path="res://Assets/Trading/trading_assets_preview.png" id="2_xurub"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w3tj6"]
 bg_color = Color(0, 0, 0, 1)
@@ -18,15 +19,16 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_botfq")
 
-[node name="Panel" type="Panel" parent="." unique_id=646197446]
+[node name="TerminalPanel" type="Panel" parent="." unique_id=646197446]
 layout_mode = 0
 offset_right = 1156.0
 offset_bottom = 648.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_w3tj6")
 metadata/_edit_use_anchors_ = true
 
-[node name="Label" type="Label" parent="Panel" unique_id=160006251]
+[node name="TitleLabel" type="Label" parent="TerminalPanel" unique_id=160006251]
 z_index = 2
 layout_mode = 1
 anchors_preset = 5
@@ -39,7 +41,7 @@ grow_horizontal = 2
 theme_override_font_sizes/font_size = 50
 text = "Welcome To DA-BANK Trading TERMINAL"
 
-[node name="Button" type="Button" parent="Panel" unique_id=1986972196]
+[node name="BuyButton" type="Button" parent="TerminalPanel" unique_id=1986972196]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 60.0
@@ -53,14 +55,14 @@ theme_override_colors/font_outline_color = Color(0.2443755, 0.6799611, 0.1635898
 theme_override_colors/icon_normal_color = Color(0, 0.7842622, 0.2492621, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_2fq21")
 
-[node name="Sprite2D" type="Sprite2D" parent="Panel/Button" unique_id=680952225]
+[node name="Sprite2D" type="Sprite2D" parent="TerminalPanel/BuyButton" unique_id=680952225]
 position = Vector2(271, 335)
 scale = Vector2(9.583332, 11.086955)
-texture = ExtResource("1_0fbet")
+texture = ExtResource("2_xurub")
 region_enabled = true
 region_rect = Rect2(97.668884, 474.98804, 48.938873, 46.966248)
 
-[node name="Button2" type="Button" parent="Panel" unique_id=1233765017]
+[node name="SellButton" type="Button" parent="TerminalPanel" unique_id=1233765017]
 layout_mode = 0
 offset_left = 592.0
 offset_top = 59.0
@@ -72,9 +74,9 @@ theme_override_colors/icon_normal_color = Color(0.9777829, 0.22924402, 0.2831541
 theme_override_styles/normal = SubResource("StyleBoxFlat_fjkkg")
 text = "Sell"
 
-[node name="Sprite2D" type="Sprite2D" parent="Panel/Button2" unique_id=966985618]
+[node name="Sprite2D" type="Sprite2D" parent="TerminalPanel/SellButton" unique_id=966985618]
 position = Vector2(268, 334)
 scale = Vector2(9.208332, 10.946809)
-texture = ExtResource("1_0fbet")
+texture = ExtResource("2_xurub")
 region_enabled = true
 region_rect = Rect2(19.724274, 475.4811, 48.493988, 47.811005)

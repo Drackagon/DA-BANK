@@ -70,7 +70,7 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[node name="4_player_SplitScreen" type="Control" unique_id=1461967619]
+[node name="4_player_SplitScreen2" type="Control" unique_id=1461967619]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -196,7 +196,7 @@ layout_mode = 2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="GridContainer" unique_id=339537081]
 
-[node name="GameUI4Player" type="Control" parent="." unique_id=519233495 node_paths=PackedStringArray("Balance", "Progress", "TimerLabel", "TimerNode")]
+[node name="GameUI" type="Control" parent="." unique_id=519233495 node_paths=PackedStringArray("Balance", "Progress", "TimerLabel", "TimerNode")]
 anchors_preset = 0
 offset_right = 1155.0
 offset_bottom = 648.0
@@ -207,7 +207,7 @@ TimerLabel = NodePath("Panel/TimerLabel")
 TimerNode = NodePath("Panel/TimerLabel/Timer")
 metadata/_edit_use_anchors_ = true
 
-[node name="Panel" type="Panel" parent="GameUI4Player" unique_id=112474367]
+[node name="Panel" type="Panel" parent="GameUI" unique_id=112474367]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -222,7 +222,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_belge")
 
-[node name="TeamBalance" type="Label" parent="GameUI4Player/Panel" unique_id=861875543]
+[node name="TeamBalance" type="Label" parent="GameUI/Panel" unique_id=861875543]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -237,7 +237,7 @@ grow_vertical = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_jvn4u")
 text = "Balance: $"
 
-[node name="TeamProgress" type="ProgressBar" parent="GameUI4Player/Panel" unique_id=1773212153]
+[node name="TeamProgress" type="ProgressBar" parent="GameUI/Panel" unique_id=1773212153]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -255,7 +255,7 @@ min_value = 1000.0
 max_value = 2000.0
 value = 1000.0
 
-[node name="TimerLabel" type="Label" parent="GameUI4Player/Panel" unique_id=1983733943]
+[node name="TimerLabel" type="Label" parent="GameUI/Panel" unique_id=1983733943]
 layout_mode = 0
 offset_left = 501.0
 offset_top = 8.0
@@ -264,12 +264,12 @@ offset_bottom = 33.0
 theme_override_styles/normal = SubResource("StyleBoxFlat_i6c6y")
 text = "Time Left: 00:00"
 
-[node name="Timer" type="Timer" parent="GameUI4Player/Panel/TimerLabel" unique_id=1834121422]
+[node name="Timer" type="Timer" parent="GameUI/Panel/TimerLabel" unique_id=1834121422]
 wait_time = 220.0
 one_shot = true
 autostart = true
 
-[node name="TeamGoal" type="Label" parent="GameUI4Player/Panel" unique_id=1377424009]
+[node name="TeamGoal" type="Label" parent="GameUI/Panel" unique_id=1377424009]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5

@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameManager="*uid://cuvmhuc8xoof5"
+PauseMenu="*uid://jmfofdskm2ju"
 
 [display]
 

@@ -15,26 +15,38 @@ public partial class GameManager : Node
 
     public GameMode SelectedGameMode;
 
+    private PauseMenu _pauseMenu;
+
     public override void _Ready()
     {
-        // Allows GameManager to process input while the game is paused.
         ProcessMode = ProcessModeEnum.Always;
-
         GD.Print("Game Manager Ready");
     }
 
     public override void _Process(double delta)
     {
-        // Pause game
+        // Pause
         if (Input.IsActionJustPressed("Pause") && !GetTree().Paused)
         {
-            GetTree().Paused = true;
-            GD.Print("Game Paused");
+            _pauseMenu = GetTree().CurrentScene
+                .FindChild("PauseMenu", true, false) as PauseMenu;
+
+            if (_pauseMenu != null)
+            {
+                _pauseMenu.ShowPauseMenu();
+                GetTree().Paused = true;
+                GD.Print("Game Paused");
+            }
         }
 
-        // Resume game
+        // Resume using keyboard/controller input
         if (Input.IsActionJustPressed("Resume") && GetTree().Paused)
         {
+            if (_pauseMenu != null)
+            {
+                _pauseMenu.HidePauseMenu();
+            }
+
             GetTree().Paused = false;
             GD.Print("Game Resumed");
         }

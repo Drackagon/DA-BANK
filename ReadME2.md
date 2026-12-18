@@ -178,18 +178,16 @@ The game includes a pause feature
 
 **Scene/script location:** Add the exact path of the pause-menu scene or script from the current project before submitting.
 
-### 8. Sound and Visual Assets
+### 8. Visual Assets
 
 **Files:**
 
-- Sound scene: `Scenes/Sounds.tscn`
 - Asset directory: `Assets/`
 
 **How to test:**
 
 1. Run the game.
 2. Check that the character sprites, buildings, map graphics, and interface elements appear correctly.
-3. Test the relevant gameplay scenes and verify that their configured sound effects play.
 
 ## Object-Oriented Programming Concepts
 

@@ -29,6 +29,7 @@ public partial class Bank1 : TileMapLayer
 	{
 		if (body is players)
 		{
+			body.Position = new Vector2(2.0f, -17.0f);
 			GD.Print("Player entered");
 			
 		}

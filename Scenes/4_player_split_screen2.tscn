@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dondvddv0uflc" path="res://Scenes/Player_4.tscn" id="5_t16np"]
 [ext_resource type="PackedScene" uid="uid://bgdsndmpefy6h" path="res://Scenes/map2.tscn" id="6_48hqt"]
 [ext_resource type="Script" uid="uid://b4wj4aff3magc" path="res://Scripts/GameUI2.cs" id="7_m3lti"]
+[ext_resource type="PackedScene" uid="uid://jmfofdskm2ju" path="res://Scenes/PauseMenu.tscn" id="8_v7q67"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m3lti"]
 bg_color = Color(0.099985994, 0.099985994, 0.099985994, 1)
@@ -283,3 +284,11 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_v7q67")
 text = "Goal: $10000"
+
+[node name="PauseMenu" parent="GameUI2" unique_id=546630489 instance=ExtResource("8_v7q67")]
+visible = false
+layout_mode = 1
+offset_left = 10.0
+offset_top = 15.0
+offset_right = -12.0
+offset_bottom = 15.0

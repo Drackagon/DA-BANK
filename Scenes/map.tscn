@@ -100,6 +100,9 @@ corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_detail = 4
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qke16"]
+size = Vector2(210, 227)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q0mm3"]
 texture = ExtResource("3_myvm1")
 11:0/0 = 0
@@ -5921,9 +5924,16 @@ scale = Vector2(0.4, 0.4)
 theme_override_colors/default_color = Color(0.103743516, 0.10374353, 0.103743516, 1)
 theme_override_font_sizes/normal_font_size = 16
 theme_override_styles/normal = SubResource("StyleBoxFlat_wxm5j")
-text = "Go Left to upgrade skills"
+text = "Go Left to invest"
 fit_content = true
 scroll_active = false
+
+[node name="ComputerRoom" type="Area2D" parent="Bank" unique_id=1959423789]
+position = Vector2(3, -32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bank/ComputerRoom" unique_id=1059291993]
+position = Vector2(2535, 63.5)
+shape = SubResource("RectangleShape2D_qke16")
 
 [node name="Backdrop" type="TileMapLayer" parent="." unique_id=1306493937]
 z_index = -2
@@ -5940,3 +5950,4 @@ tile_map_data = PackedByteArray("AAC2APj/AAAGAEgAAAC2APn/AAAGAEkAAAC2APr/AAAGAEo
 tile_set = SubResource("TileSet_ncu7s")
 
 [connection signal="body_entered" from="Bank/Area2D" to="Bank" method="EnterBank"]
+[connection signal="body_entered" from="Bank/ComputerRoom" to="Bank" method="EnterComputer"]

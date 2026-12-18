@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://coxe2yxmasp8a" path="res://Scenes/Player_3.tscn" id="4_belge"]
 [ext_resource type="PackedScene" uid="uid://dondvddv0uflc" path="res://Scenes/Player_4.tscn" id="5_jvn4u"]
 [ext_resource type="Script" uid="uid://cl2islkkql368" path="res://Scripts/GameUI.cs" id="7_v3pac"]
+[ext_resource type="PackedScene" uid="uid://jmfofdskm2ju" path="res://Scenes/PauseMenu.tscn" id="8_belge"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_belge"]
 bg_color = Color(0.099985994, 0.099985994, 0.099985994, 1)
@@ -283,3 +284,11 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_jvn4u")
 text = "Goal: $2000"
+
+[node name="PauseMenu" parent="GameUI" unique_id=546630489 instance=ExtResource("8_belge")]
+visible = false
+layout_mode = 1
+offset_left = 10.0
+offset_top = 15.0
+offset_right = -12.0
+offset_bottom = 15.0

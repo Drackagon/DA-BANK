@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d38jjcupfgfwf"
-path="res://.godot/imported/basic.png-35c8e0f6172dc173351ae266d4e2abfc.ctex"
+uid="uid://cvug70mg1owmn"
+path="res://.godot/imported/village_man_idle_up.png-48ff59dec41e0d5b0ab0a7e4115f51a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/ProgressTextures/basic.png"
-dest_files=["res://.godot/imported/basic.png-35c8e0f6172dc173351ae266d4e2abfc.ctex"]
+source_file="res://Assets/Player/village_man_idle_up.png"
+dest_files=["res://.godot/imported/village_man_idle_up.png-48ff59dec41e0d5b0ab0a7e4115f51a0.ctex"]
 
 [params]
 

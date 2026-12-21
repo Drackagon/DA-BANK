@@ -8,7 +8,6 @@
 [ext_resource type="Script" uid="uid://djwmetelqywr3" path="res://Scripts/Bank2.cs" id="5_5yc7q"]
 [ext_resource type="Texture2D" uid="uid://dkta5cne0x1q1" path="res://Assets/Interior/Modern tiles_Free/Interiors_free/32x32/Interiors_free_32x32.png" id="5_ietj0"]
 [ext_resource type="Texture2D" uid="uid://dp82hygivfpvo" path="res://Assets/Interior/Modern tiles_Free/Characters_free/Alex_idle_anim_16x16.png" id="6_slxia"]
-[ext_resource type="Texture2D" uid="uid://buhq6tbw2c2g3" path="res://Assets/Interior/Modern tiles_Free/Characters_free/Adam_idle_anim_16x16.png" id="7_kkkch"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7sy4k"]
 texture = ExtResource("3_7sy4k")
@@ -6083,8 +6082,11 @@ texture = ExtResource("6_slxia")
 22:1/0 = 0
 23:1/0 = 0
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7sy4k"]
+load_path = "res://.godot/imported/Adam_idle_anim_16x16.png-97c736664e1cd8048b1387664f9e01fc.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_olcgw"]
-texture = ExtResource("7_kkkch")
+texture = SubResource("CompressedTexture2D_7sy4k")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -6140,7 +6142,7 @@ sources/0 = SubResource("TileSetAtlasSource_6q3n4")
 sources/1 = SubResource("TileSetAtlasSource_4c2oa")
 sources/2 = SubResource("TileSetAtlasSource_olcgw")
 
-[node name="Map" type="Node2D" unique_id=729446096]
+[node name="Map2" type="Node2D" unique_id=729446096]
 
 [node name="CharacterBody2D2" parent="." unique_id=444781210 instance=ExtResource("1_wesmn")]
 position = Vector2(1210, 302)

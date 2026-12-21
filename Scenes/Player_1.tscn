@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ud6qafn3xjbi" path="res://Assets/Player/atlas/village_man_walk_left.png" id="2_okep5"]
 [ext_resource type="Texture2D" uid="uid://by4urdpks3qcm" path="res://Assets/Player/atlas/village_man_walk_up.png" id="3_701bs"]
 [ext_resource type="Texture2D" uid="uid://brtircmum7g7d" path="res://Assets/Player/atlas/village_man_walk_right.png" id="3_um20x"]
+[ext_resource type="Texture2D" uid="uid://c3xq56xj0m5e6" path="res://Assets/Player/atlas/village_man_idle_up.png" id="4_701bs"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xc2ir"]
 atlas = ExtResource("1_456kv")
@@ -73,6 +74,22 @@ region = Rect2(256, 0, 64, 64)
 [sub_resource type="AtlasTexture" id="AtlasTexture_ox7jy"]
 atlas = ExtResource("3_um20x")
 region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnl6w"]
+atlas = ExtResource("4_701bs")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4mopf"]
+atlas = ExtResource("4_701bs")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu1pc"]
+atlas = ExtResource("4_701bs")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_06n3h"]
+atlas = ExtResource("4_701bs")
+region = Rect2(192, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_nuy6j"]
 animations = [{
@@ -146,6 +163,23 @@ animations = [{
 "loop": 1,
 "name": &"Right",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnl6w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4mopf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu1pc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_06n3h")
+}],
+"loop": 1,
+"name": &"Up",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3wyh8"]
@@ -160,7 +194,7 @@ script = ExtResource("1_um20x")
 texture_filter = 1
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_nuy6j")
-animation = &"Down"
+animation = &"Idle"
 autoplay = "Idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=725517325]
